@@ -1,4 +1,4 @@
-# quickpic
+🤳 # quickpic 
 
 🆕QuickPic AI App
 
